@@ -15,9 +15,9 @@ This background will be used for all dialogs.
 
 2. Code the include and don't worry about using $PARAM yet. Just like this:
 
-    <include name="Dialog_Furniture_Background">
+    ``<include name="Dialog_Furniture_Background">
         **Content**
-    </include>
+    </include>``
 
 3. Adjust the textures to suit (link to textures to go here)
 
