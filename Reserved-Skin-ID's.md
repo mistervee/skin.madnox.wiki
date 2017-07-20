@@ -7,6 +7,11 @@ _Media Menu_ 9050 to 9999 reserved
 * Buttons 9061 to 9090
 * Include - MediaMenu_Common_Bottom - 9091 to 9999
 
+_Media Menu View Settings_ 
+Custom_1122_ViewSettings.xml with conditional include
+example - include name = MediaMenu_Viewsettings_???????? 
+* From id 101 and up
+
 _Home_ 9000 to 9049 reserved
 
 * Mainmenu 9000
