@@ -4,8 +4,11 @@ Use $PARAM includes, adjust dimensions and diffuse texture to suit panel size
 
 _Panels_
 Panel_Default (see settings.xml for example)
+
 Panel_SideBlade (see Custom_1114 for example)
+
 Panel_Side (see settingcategory.xml for example)
+
 
 _Animations_
 Animation_VisibleFade (Fade for visible conditions)
